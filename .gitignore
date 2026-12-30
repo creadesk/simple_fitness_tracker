@@ -1,0 +1,24 @@
+# Gradle and Kotlin build state
+.gradle/
+.kotlin/
+**/build/
+
+# Android Studio machine-local files
+local.properties
+.idea/
+*.iml
+
+# Native build output
+.externalNativeBuild/
+.cxx/
+
+# Generated packages and local signing material
+*.apk
+*.aab
+*.ap_
+*.jks
+*.keystore
+key.properties
+
+# Local captures
+captures/
